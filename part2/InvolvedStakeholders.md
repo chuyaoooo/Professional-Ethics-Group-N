@@ -47,4 +47,8 @@ Two groups who never directly create accounts on Courtsite are nevertheless mate
 | **Software Developers** | Primary (Engineers) | Clickwrap UI, SPA telemetry scripts, rigid payment state machine without automated dispute/rollback | Moral friction between employer goals and SE Code obligations; accountability for checkout glitches | Client-side DevTools inspection; dashboard walkthrough (missing dispute UI); Terms of Use Clauses 5, 12 |
 | **Partner Centres & Front-Desk Staff** | Primary (Business Partners / Workers) | Upfront payment collection; direct-complaint offloading; shared customer databases | Reduced no-shows, but forced to absorb all customer disputes, payment friction, and PDPA data-handling risks | Terms of Use Clauses 1, 5, 6, 13; Privacy Policy Clause 3; platform marketplace fee structure |
 | **Invited Players & Minors (<18)** | Indirect (Non-Users) | Unverified third-party data submission; extended third-party liability waivers; 18+ account bar | Personal data stored and legal liability waived without independent notification or consent | Privacy Policy Clause 1 (para. 2); Terms of Use Clauses 3, 13 |
-| **Digitally Excluded Residents** | Indirect (Non-Users) | Mandatory online registration and cashless digital payment at digitized community venues | Structural exclusion of older, unbanked, or non-smartphone community members from local sports halls | Live booking walkthrough (cashless-only checkout); Courtsite's 200+ local venue footprint |
+| **Digitally Excluded Residents** | Indirect (Non-Users) | Mandatory online registration and cashless digital payment at digitized community venues | Structural exclusion of older, unbanked, or non-smartphone community members from local sports halls | Live booking walkthrough (cashless-only checkout); Courtsite's 200+ 
+local venue footprint |
+
+## References
+Personal Data Protection (Amendment) Act 2024 (Malaysia), Act A1727.
