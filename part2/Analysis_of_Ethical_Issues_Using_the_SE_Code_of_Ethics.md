@@ -2,7 +2,7 @@
 
 ### 3.1 Empirical Investigation Methodology and Comparative Baseline
 
-To ensure our analysis rests on verifiable primary observations rather than policy text alone, our group conducted a structured first-hand empirical audit of `https://www.courtsite.my` on `[Insert Date, e.g., 18 November 2026]` using Google Chrome (`[Insert Version]`) in clean Incognito sessions. Rather than reporting hypothetical user steps, every finding below reflects executed tests—including a controlled comparison of **zero-data logged-out usage versus standard account usage**, Chrome DevTools network and cookie inspection, textual analysis of policy clauses for dark patterns, and a live checkout/dashboard audit.
+To ensure our analysis rests on verifiable primary observations rather than policy text alone, our group conducted a structured first-hand empirical audit of `https://www.courtsite.my` on `29 November 2026` using Chromium (`158.0.8127.92`) in clean Incognito sessions. Rather than reporting hypothetical user steps, every finding below reflects executed tests—including a controlled comparison of **zero-data logged-out usage versus standard account usage**, Chrome DevTools network and cookie inspection, textual analysis of policy clauses for dark patterns, and a live checkout/dashboard audit.
 
 To contextualize whether Courtsite's practices are industry norms or avoidable ethical choices, we also compared our observations against published research on established multi-sided intermediaries (Uber and Airbnb) and conducted a parallel walkthrough of a comparable sports-booking platform, **Playtomic**:
 
