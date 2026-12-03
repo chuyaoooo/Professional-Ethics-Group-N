@@ -2,19 +2,19 @@
 
 ## Appendix A – Courtsite Registration and Privacy Investigation
 
-**Figure A1.** Courtsite registration page showing the email and password requirements.
+Figure A1. Registration requirement before booking
+
+The screenshot shows that an unauthenticated user attempting to proceed with a booking is prompted to create an account or sign in. This demonstrates that browsing is available without registration, but access to the booking process requires an account.
 
 
-**Figure A2.** Registration interface showing the agreement to the Terms of Use and Privacy Policy, without a separate consent checkbox.
 
-**Figure A3.** Profile-completion form showing mandatory name and telephone number fields, alongside optional date of birth and gender fields.
+Figure A2. Signup process and agreement to platform policies
 
-**Figure A4.** Postcode field and the explanation that it is used to recommend nearby venues.
-
-**Figure A5.** Statement on the profile-completion form indicating that telephone numbers remain private and are not visible on user profiles.
-
-## Appendix B – Courtsite Booking and Account Investigation
+The signup page links account registration with agreement to the Courtsite Terms of Use and Privacy Policy. No separate consent checkbox is presented. The interface also provides alternative registration methods through Google and Facebook.
 
 
-## Appendix C – Comparative Platform Investigation
+
+Figure A3. Profile completion and personal information requirements
+
+The profile setup page requires users to provide their name and telephone number. Date of birth, gender and postcode are not marked as mandatory. The interface states that telephone numbers will remain private and will not be visib
 
