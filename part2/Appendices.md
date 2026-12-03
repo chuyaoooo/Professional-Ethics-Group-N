@@ -2,14 +2,14 @@
 
 ## Appendix A – Courtsite Registration and Privacy Investigation
 
-Figure A1. Registration requirement before booking
+Figure A1. Registration requirement before booking (captured 3 December 2026)
 
 The screenshot shows that an unauthenticated user attempting to proceed with a booking is prompted to create an account or sign in. This demonstrates that browsing is available without registration, but access to the booking process requires an account.
 
 ![Figure A1 – Registration prompt](figures/A1_registration_prompt.png)
 
 
-Figure A2. Signup process and agreement to platform policies
+Figure A2. Signup process and agreement to platform policies (captured 3 December 2026)
 
 The signup page links account registration with agreement to the Courtsite Terms of Use and Privacy Policy. No separate consent checkbox is presented. The interface also provides alternative registration methods through Google and Facebook.
 
@@ -17,8 +17,26 @@ The signup page links account registration with agreement to the Courtsite Terms
 
 
 
-Figure A3. Profile completion and personal information requirements
+Figure A3. Profile completion and personal information requirements (captured 3 December 2026)
 
-The profile setup page requires users to provide their name and telephone number. Date of birth, gender and postcode are not marked as mandatory. The interface states that telephone numbers will remain private and will not be visib
+The profile setup page requires users to provide their name and telephone number. Date of birth, gender and postcode are not marked as mandatory. The interface states that telephone numbers will remain private and will not be visible on the user's profile, and that the postcode will only be used to suggest nearby venues.
 
 ![Figure A3 – Profile setup](figures/A3_profile_setup.png)
+
+
+## Appendix B – Correspondence with Courtsite Legal Team (20 October 2026)
+
+This enquiry was first reported in our Part 1 proposal.
+
+<img width="809" height="259" alt="Enquiry email sent to Courtsite's legal team on 20 October 2026" src="https://github.com/user-attachments/assets/40dbd284-9a3c-4aec-94cb-d031f1e91df3" />
+
+The enquiry asked six questions:
+
+1. **Sign-up data:** which details listed in the Privacy Policy are required to create an account, and which are optional.
+2. **Retention:** how long account and booking records are kept, and what happens to them after a deletion request.
+3. **Sharing and storage:** which categories of third parties receive user data, and in which countries data is stored.
+4. **Requests:** how long access, correction or deletion requests normally take, and whether a data protection officer or portability process exists.
+5. **CCTV at automated centres:** who operates it, how long footage is kept, and which notice covers it.
+6. **Refunds:** what counts as a "technical glitch" under clause 5 of the Terms of Use, and how a user can report one.
+
+Reply requested by 28 October 2026. No response received as of 2 November 2026.
