@@ -4,7 +4,7 @@ Because Courtsite mediates commercial transactions and physical facility access 
 
 ### 2.1 Direct Users (Recreational Athletes and Team Organizers)
 
-Direct users are individuals aged 18 and above who create accounts to browse courts and pay booking fees upfront (Courtsite Web Solutions Sdn. Bhd., 2024b, Clauses 2–3). Five practices identified in our investigation directly impact them:
+Direct users are individuals aged 18 and above who create accounts to browse courts and pay booking fees upfront (Courtsite Web Solutions Sdn. Bhd., 2024b, Clauses 2–3). Four practices identified in our investigation directly impact them:
 
 * **Data-Gated Access and Pre-Consent Tracking:** While Privacy Policy Clause 5 labels data disclosure "optional," our comparative no-data walkthrough confirmed that logged-out visitors cannot complete a booking without submitting personal details and accepting bundled commercial processing, including direct marketing (Courtsite Web Solutions Sdn. Bhd., 2024a, Clauses 3, 5–6). Browser developer-tool logs further show third-party telemetry executing before users interact with any consent prompt.
 * **Asymmetric Financial Harm and Missing Dispute Controls:** Bookings are immediately "confirmed and final" and non-refundable except for user-faultless "technical glitches," yet Clause 12 disclaims internet and communication delays (Courtsite Web Solutions Sdn. Bhd., 2024b, Clauses 5, 12). Dashboard inspection confirms no self-service cancellation or dispute workflow exists, exposing users to unrecovered losses during payment timeouts or emergencies.
