@@ -14,7 +14,7 @@ Two findings made us more cautious than we were in Part 1. First, some wording w
 
 ### 5.4 Limits of Our Analysis
 
-Our evidence comes from outside the system: published policies, our own walkthrough and public reviews. We cannot see how often payments fail or how complaints are handled internally, and Courtsite did not reply to our enquiry (Appendix A). Our conclusions are therefore about Courtsite's design and wording, not about the intentions of the people who built it.
+Our evidence comes from outside the system: published policies, our own walkthrough and public reviews. We cannot see how often payments fail or how complaints are handled internally, and Courtsite did not reply to our enquiry (Appendix B). Our conclusions are therefore about Courtsite's design and wording, not about the intentions of the people who built it.
 
 ## References
 
