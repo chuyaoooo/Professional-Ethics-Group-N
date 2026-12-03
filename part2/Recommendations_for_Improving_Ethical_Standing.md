@@ -23,8 +23,6 @@ None of these recommendations requires Courtsite to own or inspect venues, or to
 
 ### 6.2 Implementation Priorities and Evaluation Measures
 
-R1 and the policy-disclosure components of R6 are likely to be less complex than changes involving payment processing or venue coordination. However, implementation costs cannot be determined without access to Courtsite's technical architecture. R2, particularly automated reconciliation of failed payment transactions, may require substantial integration with existing payment systems. Recommendations should therefore be prioritised according to ethical urgency, technical feasibility and stakeholder impact rather than assumed development cost alone.
-
 **Table 6.2: Implementation Priorities and Proposed Evaluation Measures**
 
 | Recommendation | Priority | Proposed Evaluation Measure |
