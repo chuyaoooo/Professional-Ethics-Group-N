@@ -23,6 +23,23 @@ The profile setup page requires users to provide their name and telephone number
 
 ![Figure A3 – Profile setup](figures/A3_profile_setup.png)
 
+Figure A5. Inability to revise billing name after booking (captured 3 December 2026)
+
+The screenshot demonstrates that users are unable to revise the billing name after a booking has been completed, indicating a limitation in the available post-booking account and payment controls.
+
+![Figure A5 – Inability to revise billing name after booking](figures/A5_billing_name.png)
+
+Figure A6. Cancellation and refund restrictions disclosed before payment (captured 3 December 2026)
+
+The screenshot shows that Courtsite communicates its cancellation and refund restrictions before users proceed with checkout and payment. This provides advance notice of the restrictions before users commit to a booking.
+
+![Figure A6 – Cancellation and refund restrictions disclosed before payment](figures/A6_cancellation_refund.png)
+
+Figure A7. Venue-specific court policies and available safety information (captured 3 December 2026)
+
+The screenshot shows the individual policies provided for a particular court or venue. During the investigation, the venue information examined did not identify specific safety standards, inspection criteria or known hazards.
+
+![Figure A7 – Venue-specific court policies and available safety information](figures/A7_venue_policies.png)
 
 ## Appendix B – Correspondence with Courtsite Legal Team (20 October 2026)
 
