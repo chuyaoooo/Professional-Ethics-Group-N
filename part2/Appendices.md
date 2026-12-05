@@ -23,6 +23,12 @@ The profile setup page requires users to provide their name and telephone number
 
 ![Figure A3 – Profile setup](figures/A3_profile_setup.png)
 
+Figure A4. Customer support channels (captured 3 December 2026)
+
+The help page offers email support, with replies promised within one working day, a business team contact for venue listings and partnerships, and WhatsApp live chat available every day from 9:00 am to 10:00 pm.
+
+![Figure A4 – Customer support channels](figures/A4_customer_support.png)
+
 Figure A5. Inability to revise billing name after booking (captured 3 December 2026)
 
 The screenshot demonstrates that users are unable to revise the billing name after a booking has been completed, indicating a limitation in the available post-booking account and payment controls.
