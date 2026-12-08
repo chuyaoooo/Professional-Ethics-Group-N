@@ -37,6 +37,10 @@ Venue pages display facility amenities and house rules covering refunds, resched
 
 ![Figure A7 – Venue-specific court policies and available safety information](figures/A7_venue_policies.png)
 
+**Figure A8.** Venue information can be accessed by the user before login
+
+![Figure A8 – Venue Loading](figures/A8_venue_loading.png)
+
 ## Appendix B – Correspondence with Courtsite Legal Team (20 October 2026)
 
 This enquiry was first reported in our Part 1 proposal.
