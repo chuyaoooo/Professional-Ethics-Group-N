@@ -23,7 +23,7 @@ We audited `https://www.courtsite.my` between 29 November and 3 December 2026 in
 
 | Stage | Logged out | Registered | Gap observed |
 | :--- | :--- | :--- | :--- |
-| **Browsing venues** | Venue details, photos and slots load without personal data `[Insert Figure 1A]` | Same, plus booking history | DevTools recorded analytics requests and tracking cookies (e.g. `_ga`) on first load, before any consent prompt `[Insert Figure 2]` |
+| **Browsing venues** | Venue details, photos and slots load without personal data (Figure A8) | Same, plus booking history | DevTools recorded analytics requests and tracking cookies (e.g. `_ga`) on first load, before any consent prompt `[Insert Figure 2]` |
 | **Checkout** | Blocked by a login prompt (Figure A1) | Proceeds to payment | "Optional" data is required for the platform's core purpose |
 | **Registration** | Required fields block submission (Figure A3) | Name, email and phone required; clicking "Sign Up" accepts both policies (Figures A2–A3) | No way to give booking data while declining marketing |
 
