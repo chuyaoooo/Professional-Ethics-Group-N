@@ -41,6 +41,18 @@ Venue pages display facility amenities and house rules covering refunds, resched
 
 ![Figure A8 – Venue Loading](figures/A8_venue_loading.png)
 
+Figure A9. Cloudflare Real User Monitoring script (`beacon.min.js`) loaded during logged-out browsing (captured 9 December 2026)
+
+The screenshot shows Chromium DevTools Network traffic in a clean incognito session filtered by `beacon`. The `beacon.min.js` script loads with status 200 on initial page load before any user interaction or visitor notice.
+
+![Figure A9 – Cloudflare beacon script in DevTools](figures/A9_devtools_beacon.png)
+
+Figure A10. Sentry telemetry requests fired during logged-out browsing (captured 9 December 2026)
+
+The screenshot shows Chromium DevTools Network traffic in the same clean incognito session filtered by `sentry`. Seven `envelope` fetch requests return status 200, transmitting client diagnostics to Sentry on first load without visitor disclosure.
+
+![Figure A10 – Sentry telemetry requests in DevTools](figures/A10_devtools_sentry.png)
+
 ## Appendix B – Correspondence with Courtsite Legal Team (20 October 2026)
 
 This enquiry was first reported in our Part 1 proposal.
