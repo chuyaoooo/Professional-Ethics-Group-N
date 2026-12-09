@@ -40,22 +40,3 @@ Rule Utilitarianism therefore **accepts proportionate, venue-configured cancella
 | **Safety Responsibility Gap (Cl. 11, 13 & No Hazard Reporting; Fig. A7)** | **Impermissible:** Waives injury recourse for non-signing teammates and minors without consent or disclosure. | **Impermissible:** Leaving hazards unreported causes preventable injuries whose harm outweighs lightweight reporting costs. | **Convergence:** Without owning venues, Courtsite should adopt cooperative safety reporting and remove third-party waivers. |
 | **Non-Refundable Checkout & Ambiguous "Glitch" Rule (Cl. 5, 6, 12; Fig. A6)** | **Impermissible as Formulated:** Even with upfront checkout notice (Fig. A6), the Cl. 5/12 trap and absent dispute UI deny a promised remedy and instrumentalise venue staff. | **Conditionally Permissible (If Tiered):** Venue-set non-refundable windows protect local halls from no-shows, provided failed payments auto-refund and early cancellation tiers exist (Playtomic, 2026a, 2026b). | **Productive Divergence:** Deontology forbids misleading exceptions and unrefunded payment failures; Rule Utilitarianism guides proportionate cancellation windows inside those limits. |
 
-##Reference
-
-Association for Computing Machinery. (1999). *Software engineering code of ethics and professional practice (Version 5.2)*. https://www.acm.org/code-of-ethics/software-engineering-code
-
-Courtsite Web Solutions Sdn. Bhd. (2024a, August). *Privacy policy: Personal data protection notification and consent for users*. Courtsite. https://www.courtsite.my/terms/privacy
-
-Courtsite Web Solutions Sdn. Bhd. (2024b, August). *Terms of use*. Courtsite. https://www.courtsite.my/terms/service
-
-Filatova-Bilous, N. (2021). Once again platform liability: On the edge of the 'Uber' and 'Airbnb' cases. *Internet Policy Review*, *10*(2), 1–26. https://doi.org/10.14763/2021.2.1559
-
-Gray, C. M., Kou, Y., Battles, B., Hoggatt, J., & Toombs, A. L. (2018). The dark (patterns) side of UX design. In *Proceedings of the 2018 CHI Conference on Human Factors in Computing Systems* (Paper 534, pp. 1–14). ACM. https://doi.org/10.1145/3173574.3174108
-
-Kant, I. (1998). *Groundwork of the metaphysics of morals* (M. Gregor, Trans.). Cambridge University Press. (Original work published 1785)
-
-McNamara, A., Smith, J., & Murphy-Hill, E. (2018). Does ACM's code of ethics change ethical decision making in software development? In *Proceedings of the 2018 26th ACM Joint Meeting on European Software Engineering Conference and Symposium on the Foundations of Software Engineering* (pp. 729–733). ACM. https://doi.org/10.1145/3236024.3264833
-
-Mill, J. S. (2001). *Utilitarianism* (G. Sher, Ed.; 2nd ed.). Hackett Publishing Company. (Original work published 1861)
-
-Radin, M. J. (2013). *Boilerplate: The fine print, vanishing rights, and the rule of law*. Princeton University Press.
