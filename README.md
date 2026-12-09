@@ -65,4 +65,4 @@
 | [5. Critical Reflection](part2/Critical_Reflection.md) | Reflections on frameworks, conflicting insights, and study limits |
 | [6. Recommendations](part2/Recommendations_for_Improving_Ethical_Standing.md) | Actionable recommendations (R1–R8), trade-offs, and evaluation measures |
 | [References](part2/References.md) | Unified APA 7 reference list |
-| [Appendices](part2/Appendices.md) | Appendix A (Figures A1–A8) and Appendix B (legal team correspondence) |
+| [Appendices](part2/Appendices.md) | Ihfaz Hussain Chowdhury |
