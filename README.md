@@ -40,7 +40,7 @@
 | 4. Application of Selected Ethical Theories | SE Code limits, Kantian Deontology, Rule Utilitarianism, comparative synthesis | [Name] |
 | 5. Critical Reflection | SE Code limits, theory conflicts, evolution since Part 1, analysis limits | [Name] |
 | 6. Recommendations | Actionable technical/policy recommendations (R1–R8), priorities, evaluation measures | Sean Chew Jiet Lun |
-| Appendices & Figures | Walkthrough screenshots (Figures A1–A8) and legal enquiry correspondence (Appendix B) | [Name] |
+| Appendices & Figures | Walkthrough screenshots (Figures A1–A8) and legal enquiry correspondence (Appendix B) | Ihfaz Hussain Chowdhury |
 | References, formatting and final proofreading | Unified APA 7 referencing, word count, final compilation | Group Effort |
 
 ## Files
