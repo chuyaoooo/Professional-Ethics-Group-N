@@ -16,14 +16,3 @@ Two findings made us more cautious than we were in Part 1. First, some wording w
 
 Our evidence comes from outside the system: published policies, our own walkthrough and public reviews. We cannot see how often payments fail or how complaints are handled internally, and Courtsite did not reply to our enquiry (Appendix B). Our conclusions are therefore about Courtsite's design and wording, not about the intentions of the people who built it.
 
-## References
-
-Association for Computing Machinery. (1999). *Software engineering code of ethics and professional practice (Version 5.2)*. https://www.acm.org/code-of-ethics/software-engineering-code
-
-Courtsite Web Solutions Sdn. Bhd. (2024b, August). *Terms of use*. Courtsite. https://www.courtsite.my/terms/service
-
-Helberger, N., Pierson, J., & Poell, T. (2018). Governing online platforms: From contested to cooperative responsibility. *The Information Society*, *34*(1), 1–14. https://doi.org/10.1080/01972243.2017.1391913
-
-Nissenbaum, H. (1996). Accountability in a computerized society. *Science and Engineering Ethics*, *2*(1), 25–42.
-
-Personal Data Protection Act 2010 (Malaysia), Act 709.
