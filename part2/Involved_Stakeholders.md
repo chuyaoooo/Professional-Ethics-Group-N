@@ -45,12 +45,3 @@ Three non-user groups are affected without ever registering:
 | **Digitally excluded residents** | Indirect | Account and online payment required | Harder access to local courts | Figure A1 |
 | **Insurers and regulators** | Indirect | Disclaimers; indemnity; third-party data sharing | Unclear accountability after injuries or data breaches | ToS Cl. 10, 13; Privacy Policy Cl. 4; Personal Data Protection (Amendment) Act 2024 |
 
-## References
-
-Association for Computing Machinery. (1999). *Software engineering code of ethics and professional practice (Version 5.2)*. https://www.acm.org/code-of-ethics/software-engineering-code
-
-Courtsite Web Solutions Sdn. Bhd. (2024a, August). *Privacy policy: Personal data protection notification and consent for users*. Courtsite. https://www.courtsite.my/terms/privacy
-
-Courtsite Web Solutions Sdn. Bhd. (2024b, August). *Terms of use*. Courtsite. https://www.courtsite.my/terms/service
-
-Personal Data Protection (Amendment) Act 2024 (Malaysia), Act A1727.
