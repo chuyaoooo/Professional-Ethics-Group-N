@@ -34,7 +34,7 @@
 
 | Section | Content | Person in charge |
 |---------|---------|------------------|
-| 1. Introduction | System overview, audiences, Playtomic baseline, report scope | Shuen Xian Tan |
+| 1. Introduction | System overview, audiences, Playtomic baseline, report scope | Shuen Xian Tan, Sean Chew Jiet Lun |
 | 2. Involved Stakeholders | Primary and indirect stakeholders, impact summary table | Shuen Xian Tan |
 | 3. Analysis Using the SE Code of Ethics | Empirical audit, Playtomic comparison, Issues 1 to 5 (Claim–Evidence–Reasoning–Counterpoint) | Shuen Xian Tan, Sean Chew Jiet Lun|
 | 4. Application of Selected Ethical Theories | SE Code limits, Kantian Deontology, Rule Utilitarianism, comparative synthesis | [Name] |
