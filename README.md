@@ -58,13 +58,13 @@
 ### Part 2 (`part2/`)
 | File / Section | Description |
 |------|-------------|
-| [Full Part 2 Report](part2/part2_report.md) | Complete compiled Part 2 ethical audit report |
-| [1. Introduction](part2/part2_report.md#1-introduction) | System overview, target audiences, and report scope |
-| [2. Involved Stakeholders](part2/part2_report.md#2-involved-stakeholders) | Direct and indirect stakeholder mapping and impact table |
-| [3. Analysis of Ethical Issues](part2/part2_report.md#3-analysis-of-ethical-issues-using-the-se-code-of-ethics) | Empirical audit, Playtomic comparison, and SE Code evaluation (Issues 1–5) |
-| [4. Application of Ethical Theories](part2/part2_report.md#4-application-of-selected-ethical-theories) | SE Code limitations, Kantian Deontology, and Rule Utilitarianism |
-| [5. Critical Reflection](part2/part2_report.md#5-critical-reflection) | Reflections on frameworks, conflicting insights, and study limits |
-| [6. Recommendations](part2/part2_report.md#6-recommendations-for-improving-ethical-standing) | Actionable recommendations (R1–R8), trade-offs, and evaluation measures |
-| [References](part2/part2_report.md#references) | Unified APA 7 reference list |
-| [Appendices](part2/part2_report.md#appendices) | Appendix A (legal team enquiry correspondence) |
+| [Full Part 2 Report](part2/part-2-report.md) | Complete compiled Part 2 ethical audit report |
+| [1. Introduction](part2/part-2-report.md#1-introduction) | System overview, target audiences, and report scope |
+| [2. Involved Stakeholders](part2/part-2-report.md#2-involved-stakeholders) | Direct and indirect stakeholder mapping and impact table |
+| [3. Analysis of Ethical Issues](part2/part-2-report.md#3-analysis-of-ethical-issues-using-the-se-code-of-ethics) | Empirical audit, Playtomic comparison, and SE Code evaluation (Issues 1–5) |
+| [4. Application of Ethical Theories](part2/part-2-report.md#4-application-of-selected-ethical-theories) | SE Code limitations, Kantian Deontology, and Rule Utilitarianism |
+| [5. Critical Reflection](part2/part-2-report.md#5-critical-reflection) | Reflections on frameworks, conflicting insights, and study limits |
+| [6. Recommendations](part2/part-2-report.md#6-recommendations-for-improving-ethical-standing) | Actionable recommendations (R1–R8), trade-offs, and evaluation measures |
+| [References](part2/part-2-report.md#references) | Unified APA 7 reference list |
+| [Appendices](part2/part-2-report.md#appendices) | Appendix A (legal team enquiry correspondence) |
 | [Figures](part2/figures/) | Walkthrough, DevTools telemetry, and legal enquiry screenshots |
