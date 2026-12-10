@@ -10,11 +10,12 @@
 
 | No. | Name | Student ID |
 |-----|------|------------|
-| 1 | Chu Yao Ang | 20609983 |
-| 2 | Sean Jiet Lun Chew | 20505065 |
-| 3 | Ihfaz Hussain Chowdhury | 20703088 |
+| 1 | Shuen Xian Tan | 20612945 | shuen-05 |
+| 2 | Sean Jiet Lun Chew | 20505065 | schew0407 | DhirenGitHub |
+| 3 | Ihfaz Hussain Chowdhury | 20703088 | Ihfaz-Hussain |
 | 4 | Dhiren Harindu Purasinghe | 20604846 |
-| 5 | Shuen Xian Tan | 20612945 |
+| 5 | Chu Yao Ang | 20609983 | chuyaoooo |
+
 
 ## Responsibilities
 
