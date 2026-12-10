@@ -8,8 +8,8 @@
 
 ## Group Members
 
-| No. | Name | Student ID |
-|-----|------|------------|
+| No. | Name | Student ID | Github Username |
+|-----|------|------------|-----------------|
 | 1 | Shuen Xian Tan | 20612945 | shuen-05 |
 | 2 | Sean Jiet Lun Chew | 20505065 | schew0407 | DhirenGitHub |
 | 3 | Ihfaz Hussain Chowdhury | 20703088 | Ihfaz-Hussain |
