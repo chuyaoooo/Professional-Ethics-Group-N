@@ -11,9 +11,9 @@
 | No. | Name | Student ID | Github Username |
 |-----|------|------------|-----------------|
 | 1 | Shuen Xian Tan | 20612945 | shuen-05 |
-| 2 | Sean Jiet Lun Chew | 20505065 | schew0407 | DhirenGitHub |
+| 2 | Sean Jiet Lun Chew | 20505065 | schew0407 |
 | 3 | Ihfaz Hussain Chowdhury | 20703088 | Ihfaz-Hussain |
-| 4 | Dhiren Harindu Purasinghe | 20604846 |
+| 4 | Dhiren Harindu Purasinghe | 20604846 | DhirenGitHub |
 | 5 | Chu Yao Ang | 20609983 | chuyaoooo |
 
 
